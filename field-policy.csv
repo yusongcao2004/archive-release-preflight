@@ -1,0 +1,4 @@
+field,value
+allowed_file,documents/preview.pdf
+blocked_term,INTERNAL SAMPLE
+allowed_scope,restricted
